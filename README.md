@@ -175,7 +175,7 @@ Zero Trust is based on three principles: verify explicitly, use least privilege,
 
 - **Full online study guide & flashcards:** [AB-900 Study Guide on PassIT](https://passitstudy.com/en/guides/msft_ab_900/)
 - **5 more explained exam questions:** [AB-900 Free Exam Questions](https://passitstudy.com/en/certifications/msft_ab_900/practice/)
-- **Free 20-question timed mock (no sign-up):** [Start free AB-900 mock exam](https://passitstudy.com/en/demo/msft_ab_900/#demo)
+- **Free 20-question timed mock (no sign-up):** [Start free AB-900 practice exam](https://passitstudy.com/en/exam/msft_ab_900/)
 - **Complete bank (3,392 explained questions, 110 flashcards, 38 cheat-sheet cards, 3 guide chapters, €2.99 one-time, no subscription):** [AB-900 Certification Pack](https://passitstudy.com/en/certifications/msft_ab_900/)
 
 ## Disclaimer
